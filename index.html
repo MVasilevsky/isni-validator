@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ISNI Validator</title>
+    
+    <!-- Preload fonts for better performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&display=swap"></noscript>
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>ISNI Validator</h1>
+            <p>Validate ISNI identifiers</p>
+        </header>
+
+        <main>
+            <div class="validator-form">
+                <label for="isni-input">Enter ISNI identifier:</label>
+                <div class="input-container">
+                    <input type="text" id="isni-input" placeholder="0000-0001-2131-1498" maxlength="19">
+                    <div id="check-digit-info" class="check-digit-info"></div>
+                </div>
+                <div class="format-info">
+                    <p><strong>Format:</strong> 15 digits + 1 check digit (0-9 or X)</p>
+                    <p><strong>Examples:</strong> 0000-0004-4457-7143, 0000-0000-7863-6536</p>
+                </div>
+            </div>
+            
+            <div class="info-section">
+                <h3>About ISNI</h3>
+                <p>ISNI (International Standard Name Identifier) is an international standard for uniquely identifying public identities and organizations.</p>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
